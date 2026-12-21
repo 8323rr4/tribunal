@@ -1,8 +1,8 @@
-<a href="https://tiagocardosobezerra.github.io/tribunal/"><img width="100%" alt="Tribunal: antes de apostar numa ideia, leve-a a julgamento. Um perito traz provas, um promotor ataca, a defesa responde e um júri de 100 brasileiros calibrados pelo IBGE vota em segredo. Ao lado, a sala em pixel art e a sentença: vale, se ajustar, com 62% de certeza." src="assets/readme/hero.svg" /></a>
+<a href="https://8323rr4.github.io/tribunal/"><img width="100%" alt="Tribunal: antes de apostar numa ideia, leve-a a julgamento. Um perito traz provas, um promotor ataca, a defesa responde e um júri de 100 brasileiros calibrados pelo IBGE vota em segredo. Ao lado, a sala em pixel art e a sentença: vale, se ajustar, com 62% de certeza." src="assets/readme/hero.svg" /></a>
 
 <p align="center">
-  <a href="https://tiagocardosobezerra.github.io/tribunal/"><strong>Site do projeto</strong></a> ·
-  <a href="https://tiagocardosobezerra.github.io/tribunal/sala.html"><strong>Assistir a um julgamento</strong></a> ·
+  <a href="https://8323rr4.github.io/tribunal/"><strong>Site do projeto</strong></a> ·
+  <a href="https://8323rr4.github.io/tribunal/sala.html"><strong>Assistir a um julgamento</strong></a> ·
   <a href="#instalação"><strong>Instalar</strong></a> ·
   <a href="#resultados-medidos"><strong>Resultados</strong></a>
 </p>
@@ -95,7 +95,7 @@ Uma pergunta aberta ("como resolvo X?") vira primeiro um **concurso de propostas
 estratégias diferentes apanham da acusação, e as finalistas vão ao júri ao lado do "deixar como está".
 
 O rito tem dez fases, do jeito do júri brasileiro: abertura, recusas, conselho, provas, voto secreto, acusação,
-defesa, réplica, deliberação e sentença. [Veja cada uma no site](https://tiagocardosobezerra.github.io/tribunal/#rito).
+defesa, réplica, deliberação e sentença. [Veja cada uma no site](https://8323rr4.github.io/tribunal/#rito).
 
 ## O júri: 100 brasileiros que são o Brasil
 
@@ -103,9 +103,9 @@ Cada um dos 100 jurados fictícios representa **1% da população**, com as cota
 IBGE**: idade de 1 a 100 anos, região, cor ou raça, escolaridade, renda, trabalho, religião, uso de internet e
 deficiência. O maior desvio do elenco contra o IBGE é de **0,6 ponto percentual**.
 
-<a href="https://tiagocardosobezerra.github.io/tribunal/#juri"><img width="100%" alt="Os 100 jurados em grade, coloridos por faixa de idade (20 de 0 a 14 anos, 22 de 15 a 29, 23 de 30 a 44, 19 de 45 a 59 e 16 com 60 ou mais). Ao lado, a ficha de Antônia Joaquina de Jesus, a Mãe Toinha, 100 anos, de Crato (CE): 'Ô meu fio, no meu tempo nem luz tinha. Se isso aí ajudar a gente a ver os menino de longe, é coisa boa, é.'" src="assets/readme/juri.svg" /></a>
+<a href="https://8323rr4.github.io/tribunal/#juri"><img width="100%" alt="Os 100 jurados em grade, coloridos por faixa de idade (20 de 0 a 14 anos, 22 de 15 a 29, 23 de 30 a 44, 19 de 45 a 59 e 16 com 60 ou mais). Ao lado, a ficha de Antônia Joaquina de Jesus, a Mãe Toinha, 100 anos, de Crato (CE): 'Ô meu fio, no meu tempo nem luz tinha. Se isso aí ajudar a gente a ver os menino de longe, é coisa boa, é.'" src="assets/readme/juri.svg" /></a>
 
-<p align="center"><sub><a href="https://tiagocardosobezerra.github.io/tribunal/#juri">Conheça os 100 no site</a>: cores por idade, região, renda ou internet, e a ficha de cada um.</sub></p>
+<p align="center"><sub><a href="https://8323rr4.github.io/tribunal/#juri">Conheça os 100 no site</a>: cores por idade, região, renda ou internet, e a ficha de cada um.</sub></p>
 
 São pessoas comuns, cada uma com história, valores, medos, um viés e um jeito de falar: a vendedora de geladinho
 que desiste de qualquer taxa, o ex-caminhoneiro que vê golpe em tudo, a engenheira aposentada que quer backup, a
@@ -215,11 +215,11 @@ Precisa do [Claude Code](https://claude.com/claude-code) e de Python 3.8 ou mais
 **1. Baixe a skill**
 
 ```bash
-git clone https://github.com/tiagocardosobezerra/tribunal.git ~/.claude/skills/tribunal
+git clone https://github.com/8323rr4/tribunal.git ~/.claude/skills/tribunal
 ```
 
 ```powershell
-git clone https://github.com/tiagocardosobezerra/tribunal.git $HOME\.claude\skills\tribunal
+git clone https://github.com/8323rr4/tribunal.git $HOME\.claude\skills\tribunal
 ```
 
 **2. Instale os agentes enxutos** (são eles que deixam o julgamento ~6 vezes mais barato)
@@ -335,14 +335,14 @@ Histórico de versões: [`CHANGELOG.md`](CHANGELOG.md)
 ---
 
 <p align="center">
-  <a href="https://tiagocardosobezerra.github.io/tribunal/sala.html"><strong>Assistir a um julgamento inteiro na sala</strong></a>
+  <a href="https://8323rr4.github.io/tribunal/sala.html"><strong>Assistir a um julgamento inteiro na sala</strong></a>
 </p>
 
 ## Autor
 
-Feito por **[Tiago Cardoso Bezerra](https://github.com/tiagocardosobezerra)**, que também criou o
-[Vegapunk](https://github.com/tiagocardosobezerra/vegapunk) (T-SQL com os nomes reais do seu banco), o
-[Senku](https://github.com/tiagocardosobezerra/senku) (mapeamento de processos em BPMN) e o
-[Deidara](https://github.com/tiagocardosobezerra/deidara) (do dado ao painel Power BI).
+Feito por **[Tiago Cardoso Bezerra](https://github.com/8323rr4)**, que também criou o
+[Vegapunk](https://github.com/8323rr4/vegapunk) (T-SQL com os nomes reais do seu banco), o
+[Senku](https://github.com/8323rr4/senku) (mapeamento de processos em BPMN) e o
+[Deidara](https://github.com/8323rr4/deidara) (do dado ao painel Power BI).
 
 Licença MIT. Os jurados são fictícios; qualquer semelhança com pessoas reais é coincidência.

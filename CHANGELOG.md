@@ -209,14 +209,14 @@ A versão que transforma a sentença em plano. Medida em um julgamento real cont
 Primeira versão: perito, promotor, defesa, júri de 100 brasileiros fictícios calibrados pelo IBGE, voto
 secreto dos 25, conselho de 7, sentença com confiança, sala em pixel art com o malhete e o Memory Card.
 
-[1.8.2]: https://github.com/tiagocardosobezerra/tribunal/releases/tag/v1.8.2
-[1.8.1]: https://github.com/tiagocardosobezerra/tribunal/releases/tag/v1.8.1
-[1.8.0]: https://github.com/tiagocardosobezerra/tribunal/releases/tag/v1.8.0
-[1.7.3]: https://github.com/tiagocardosobezerra/tribunal/releases/tag/v1.7.3
-[1.7.2]: https://github.com/tiagocardosobezerra/tribunal/releases/tag/v1.7.2
-[1.7.1]: https://github.com/tiagocardosobezerra/tribunal/releases/tag/v1.7.1
-[1.7.0]: https://github.com/tiagocardosobezerra/tribunal/releases/tag/v1.7.0
-[1.6.0]: https://github.com/tiagocardosobezerra/tribunal/releases/tag/v1.6.0
-[1.5.0]: https://github.com/tiagocardosobezerra/tribunal/releases/tag/v1.5.0
-[1.4.0]: https://github.com/tiagocardosobezerra/tribunal/releases/tag/v1.4.0
-[1.3.0]: https://github.com/tiagocardosobezerra/tribunal/releases/tag/v1.3.0
+[1.8.2]: https://github.com/8323rr4/tribunal/releases/tag/v1.8.2
+[1.8.1]: https://github.com/8323rr4/tribunal/releases/tag/v1.8.1
+[1.8.0]: https://github.com/8323rr4/tribunal/releases/tag/v1.8.0
+[1.7.3]: https://github.com/8323rr4/tribunal/releases/tag/v1.7.3
+[1.7.2]: https://github.com/8323rr4/tribunal/releases/tag/v1.7.2
+[1.7.1]: https://github.com/8323rr4/tribunal/releases/tag/v1.7.1
+[1.7.0]: https://github.com/8323rr4/tribunal/releases/tag/v1.7.0
+[1.6.0]: https://github.com/8323rr4/tribunal/releases/tag/v1.6.0
+[1.5.0]: https://github.com/8323rr4/tribunal/releases/tag/v1.5.0
+[1.4.0]: https://github.com/8323rr4/tribunal/releases/tag/v1.4.0
+[1.3.0]: https://github.com/8323rr4/tribunal/releases/tag/v1.3.0

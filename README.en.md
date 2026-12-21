@@ -1,8 +1,8 @@
 <img width="100%" alt="Tribunal: put anything on trial" src="assets/tribunal-banner.svg" />
 
 <p align="center">
-  <a href="https://tiagocardosobezerra.github.io/tribunal/"><strong>Project page (Portuguese)</strong></a> ·
-  <a href="https://tiagocardosobezerra.github.io/tribunal/sala.html"><strong>Watch a trial</strong></a> ·
+  <a href="https://8323rr4.github.io/tribunal/"><strong>Project page (Portuguese)</strong></a> ·
+  <a href="https://8323rr4.github.io/tribunal/sala.html"><strong>Watch a trial</strong></a> ·
   <a href="#installation"><strong>Install</strong></a> ·
   <a href="#measured-results"><strong>Results</strong></a>
 </p>
@@ -41,7 +41,7 @@ Use it for a business idea, a live app, a pull request, a product decision or a 
 
 <p align="center">
   <img width="92%" alt="The Tribunal courtroom during the secret vote: each juror reacts with their own vote" src="assets/sala-votacao.png" />
-  <br/><sub>The courtroom opens in your browser and follows the trial live. <a href="https://tiagocardosobezerra.github.io/tribunal/sala.html"><strong>See the demo</strong></a> · <a href="https://tiagocardosobezerra.github.io/tribunal/">Project page</a> (Portuguese)</sub>
+  <br/><sub>The courtroom opens in your browser and follows the trial live. <a href="https://8323rr4.github.io/tribunal/sala.html"><strong>See the demo</strong></a> · <a href="https://8323rr4.github.io/tribunal/">Project page</a> (Portuguese)</sub>
 </p>
 
 ---
@@ -107,9 +107,9 @@ Each of the 100 fictional jurors stands for **1% of the population**, using quot
 2025 PNAD household survey**: age from 1 to 100, region, race, education, income, work, religion, internet use and
 disability. The cast's largest gap against IBGE is **0.6 percentage points**.
 
-<a href="https://tiagocardosobezerra.github.io/tribunal/#juri"><img width="100%" alt="The 100 jurors in a grid, colored by age group. Beside it, the card of a 100-year-old juror from Crato, Ceará, quoting her in Portuguese." src="assets/readme/juri.svg" /></a>
+<a href="https://8323rr4.github.io/tribunal/#juri"><img width="100%" alt="The 100 jurors in a grid, colored by age group. Beside it, the card of a 100-year-old juror from Crato, Ceará, quoting her in Portuguese." src="assets/readme/juri.svg" /></a>
 
-<p align="center"><sub><a href="https://tiagocardosobezerra.github.io/tribunal/#juri">Meet all 100 on the project page (in Portuguese): color them by age, region, income or internet use, and open each juror's card.</a></sub></p>
+<p align="center"><sub><a href="https://8323rr4.github.io/tribunal/#juri">Meet all 100 on the project page (in Portuguese): color them by age, region, income or internet use, and open each juror's card.</a></sub></p>
 
 They are ordinary people, each with a story, values, fears, a bias and a way of talking: the woman who sells
 homemade popsicles and drops anything with a fee, the former truck driver who smells a scam everywhere, the retired
@@ -210,11 +210,11 @@ You need [Claude Code](https://claude.com/claude-code) and Python 3.8 or newer. 
 **1. Download the skill**
 
 ```bash
-git clone https://github.com/tiagocardosobezerra/tribunal.git ~/.claude/skills/tribunal
+git clone https://github.com/8323rr4/tribunal.git ~/.claude/skills/tribunal
 ```
 
 ```powershell
-git clone https://github.com/tiagocardosobezerra/tribunal.git $HOME\.claude\skills\tribunal
+git clone https://github.com/8323rr4/tribunal.git $HOME\.claude\skills\tribunal
 ```
 
 **2. Install the lean agents** (they are what make a trial ~6 times cheaper)
@@ -327,9 +327,9 @@ Version history: [`CHANGELOG.md`](CHANGELOG.md)
 
 ## Author
 
-Made by **[Tiago Cardoso Bezerra](https://github.com/tiagocardosobezerra)**, who also created
-[Vegapunk](https://github.com/tiagocardosobezerra/vegapunk) (T-SQL with your database's real names),
-[Senku](https://github.com/tiagocardosobezerra/senku) (process mapping in BPMN) and
-[Deidara](https://github.com/tiagocardosobezerra/deidara) (from data to Power BI dashboard).
+Made by **[Tiago Cardoso Bezerra](https://github.com/8323rr4)**, who also created
+[Vegapunk](https://github.com/8323rr4/vegapunk) (T-SQL with your database's real names),
+[Senku](https://github.com/8323rr4/senku) (process mapping in BPMN) and
+[Deidara](https://github.com/8323rr4/deidara) (from data to Power BI dashboard).
 
 MIT license. The jurors are fictional; any resemblance to real people is coincidental.
