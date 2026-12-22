@@ -1,0 +1,20 @@
+# Tribunal
+
+> Skill gratuita e de código aberto do Claude Code que leva uma ideia, um app, um código ou uma decisão a julgamento. Em vez da opinião de uma IA, entrega um processo com provas, acusação, defesa, júri e sentença.
+
+Um perito traz provas com fonte, um promotor ataca, a defesa responde e um júri vota em segredo. Os jurados são 100 brasileiros fictícios, com cotas calibradas por dados do IBGE. Foi criado pelo Bezerra (8323rr4).
+
+- O que sai: veredito com grau de certeza, sentença fundamentada, plano com próximo passo, critério de desistência e placar por perfil.
+- Pergunta aberta vira concurso: três soluções com estratégias diferentes são comparadas com "deixar como está".
+- Modos: Completo, com subagentes, e Rápido, só na conversa.
+- Requisitos: Claude Code e Python 3.8 ou mais novo, sem dependências.
+
+Limites, segundo o próprio projeto: o veredito não prevê sucesso. No teste cego com 30 casos, o júri acertou 18, resultado que não se distingue do acaso. Os jurados são simulações e não substituem conversar com pessoas reais. A skill não dá conselho de investimento e não substitui médico, advogado ou contador.
+
+## Links principais
+
+- [Página do projeto](https://8323rr4.github.io/tribunal/): apresentação completa
+- [Julgamento de demonstração](https://8323rr4.github.io/tribunal/sala.html): a sala em pixel art, do começo à sentença
+- [Código no GitHub](https://github.com/8323rr4/tribunal): repositório, com licença MIT
+- [README](https://github.com/8323rr4/tribunal/blob/main/README.md): documentação em português
+- [README em inglês](https://github.com/8323rr4/tribunal/blob/main/README.en.md): documentação em inglês
